@@ -38,11 +38,7 @@ Pemakaian program:
 ## Status
 
 - Serial dan OpenMP: sudah diuji di Colab (tanpa GPU); hasil OpenMP identik dengan serial.
-- CUDA: sudah ditulis, tetapi belum diuji pada GPU. Isi bagian hasil di bawah setelah run di T4.
 
-## Hasil
-
-_(isi setelah benchmark penuh: tabel waktu, speedup, efisiensi, scaling, titik impas CPU vs GPU)_
 
 ## Anggota kelompok
 
