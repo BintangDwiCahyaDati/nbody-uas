@@ -28,12 +28,6 @@ Pemakaian program:
 ./bin/nbody_cuda   N STEPS [SEED] [dump.bin | -] [BLOCK]
 ```
 
-## Alur kerja git
-
-- Branch per tugas: `serial`, `openmp`, `cuda`, `pengujian`. Gabungkan ke `main` lewat pull request.
-- Syarat merge: uji kebenaran (sel 5 di notebook atau `make check`) lulus.
-- Commit notebook hanya setelah output lamanya dibersihkan atau diganti hasil run terbaru.
-- Hasil run (CSV dan grafik) disimpan di `results/` dengan nama yang menyebut tanggal dan runtime.
 
 ## Status
 
