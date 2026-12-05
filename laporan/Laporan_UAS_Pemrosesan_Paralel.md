@@ -2,14 +2,6 @@
 
 ## Paralelisasi Simulasi N-Body Gravitasi dengan OpenMP dan CUDA
 
-Mata kuliah: Pemrosesan Paralel, Program Studi Sistem Komputer, Politeknik Negeri Sriwijaya
-
-Kelompok: [nomor kelompok]
-
-Anggota: [Nama 1 (NIM)], [Nama 2 (NIM)], [Nama 3 (NIM)], [Nama 4 (NIM)]
-
-Repositori: https://github.com/BintangDwiCahyaDati/nbody-uas
-
 ## Abstrak
 
 Project ini mempercepat simulasi N-body gravitasi, yaitu perhitungan gerak banyak benda yang saling tarik-menarik dengan kompleksitas O(N²) per langkah waktu. Kami membuat tiga versi program dengan input dan keluaran yang sama (serial, OpenMP, dan CUDA) dan membandingkannya dalam satu run penuh di Google Colab dengan GPU T4. Profiling menunjukkan fungsi perhitungan gaya memakan 91,35% waktu serial. Pada N = 20.000 benda dan 20 langkah, versi serial membutuhkan 58,73 detik. OpenMP dengan 2 thread membutuhkan 53,08 detik (speedup 1,11×), CUDA fp64 membutuhkan 2,10 detik (speedup 27,9×), dan CUDA fp32 dengan blok 64 membutuhkan 0,184 detik (speedup 319,8×). Semua versi paralel menghasilkan hasil yang sesuai dengan acuan serial, dan GPU mulai lebih cepat daripada CPU pada sekitar N = 500.
